@@ -1,0 +1,78 @@
+# WiFiHack v3.0 - .gitignore
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.log
+/tmp/
+*.cap
+*.csv
+
+# Fichiers de capture
+captures/
+*.pcap
+*.pcapng
+
+# Fichiers de résultats
+results/
+*.json
+*.csv
+*.txt
+
+# Environnement virtuel
+venv/
+env/
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Configuration locale
+.env
+config.local.json
+
+# Wordlists personnalisées (pour éviter de commiter des données sensibles)
+wordlists/custom_*.txt
+wordlists/generated_*.txt
+
+# Fichiers de test
+test_*.py
+*_test.py
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
